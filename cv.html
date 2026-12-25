@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>CV — Roberto Soria Casanova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    @page {
+      size: A4;
+      margin: 9mm 11mm;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #FFFFFF;
+      color: #141923;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 8.2pt;
+      line-height: 1.34;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #11161F;
+      margin-bottom: 9px;
+    }
+
+    .cv-name {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 22.5pt;
+      font-weight: 600;
+      line-height: 1.03;
+      letter-spacing: -0.02em;
+      margin: 0 0 3px;
+      color: #11161F;
+    }
+
+    .cv-tagline {
+      font-size: 8.8pt;
+      font-weight: 500;
+      color: #C23B22;
+      margin: 0;
+    }
+
+    .cv-contact {
+      text-align: right;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 7.4pt;
+      line-height: 1.48;
+      color: #374151;
+      white-space: nowrap;
+    }
+
+    .cv-contact a {
+      color: #11161F;
+      text-decoration: none;
+    }
+
+    .cv-profile {
+      background: #F7F6F2;
+      border-left: 3px solid #11161F;
+      padding: 6px 10px;
+      font-size: 8pt;
+      line-height: 1.38;
+      color: #374151;
+      margin-bottom: 10px;
+    }
+
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 1.78fr 0.92fr;
+      gap: 15px;
+      align-items: start;
+    }
+
+    section {
+      margin-bottom: 9px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    .sec-title {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 7.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #11161F;
+      padding-bottom: 2px;
+      border-bottom: 1px solid #D1CEC6;
+      margin: 0 0 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .sec-title::after {
+      content: "";
+      display: inline-block;
+      width: 22px;
+      height: 2px;
+      background: #C23B22;
+    }
+
+    .entry {
+      margin-bottom: 6.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .entry-role {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #11161F;
+      margin: 0;
+    }
+
+    .entry-date {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 6.9pt;
+      font-weight: 600;
+      color: #C23B22;
+      white-space: nowrap;
+    }
+
+    .entry-date--active {
+      color: #186A4B;
+    }
+
+    .entry-org {
+      font-size: 7.7pt;
+      font-weight: 500;
+      color: #4B5563;
+      margin: 0.5px 0 2px;
+    }
+
+    .entry ul {
+      margin: 0;
+      padding-left: 13px;
+      font-size: 7.6pt;
+      line-height: 1.33;
+      color: #374151;
+    }
+
+    .entry li + li {
+      margin-top: 1.5px;
+    }
+
+    .entry-note {
+      font-size: 7.6pt;
+      color: #374151;
+      margin: 1px 0 0;
+    }
+
+    /* Columna derecha */
+    .aside-block {
+      margin-bottom: 10px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .skill-cat {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: #11161F;
+      margin: 0 0 3px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5px;
+      margin-bottom: 6px;
+    }
+
+    .tag {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 6.6pt;
+      padding: 1.5px 4.5px;
+      background: #F4F2EC;
+      border: 1px solid #DFDCD3;
+      border-radius: 2.5px;
+      color: #141923;
+    }
+
+    .kv-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 7.6pt;
+    }
+
+    .kv-list li {
+      padding: 3px 0;
+      border-bottom: 1px dashed #DFDCD3;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .kv-list li:last-child {
+      border-bottom: none;
+    }
+
+    .kv-code {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 6.8pt;
+      font-weight: 600;
+      color: #1D4E7A;
+      white-space: nowrap;
+    }
+
+    .mini-proj {
+      margin-bottom: 6px;
+      padding-bottom: 5px;
+      border-bottom: 1px dashed #DFDCD3;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .mini-proj:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .mini-proj strong {
+      display: block;
+      font-size: 7.7pt;
+      color: #11161F;
+      margin-bottom: 1px;
+    }
+
+    .mini-proj span {
+      display: block;
+      font-size: 7.25pt;
+      color: #4B5563;
+      line-height: 1.32;
+    }
+
+    .cv-footer {
+      margin-top: 9px;
+      padding-top: 5px;
+      border-top: 1px solid #DFDCD3;
+      display: flex;
+      justify-content: space-between;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 6.8pt;
+      color: #6B7280;
+    }
+  </style>
+</head>
+<body>
+  <header class="cv-header">
+    <div>
+      <h1 class="cv-name">Roberto Soria Casanova</h1>
+      <p class="cv-tagline">Ingeniero Telemático · Ciberseguridad, Sistemas Linux &amp; Desarrollo Web</p>
+    </div>
+    <div class="cv-contact">
+      <div>Valencia, España</div>
+      <div><a href="mailto:uvrosoca@gmail.com">uvrosoca@gmail.com</a></div>
+      <div><a href="https://github.com/bxbx3rt">github.com/bxbx3rt</a></div>
+      <div><a href="https://bxbx3rt.github.io">bxbx3rt.github.io</a></div>
+    </div>
+  </header>
+
+  <div class="cv-profile">
+    Graduado en Ingeniería Telemática (ETSE-UV) y estudiante del Máster Universitario en Tecnologías Web,
+    Computación en la Nube y Aplicaciones Móviles (TWCAM). Actualmente desarrollando <strong>Paradox</strong>,
+    una VPN post-cuántica en <strong>Sibuk</strong>. Experiencia previa en desarrollo Java para la administración
+    pública (<strong>Laberit · PAI, Generalitat Valenciana</strong>) y operación de sistemas Linux en el sector
+    fintech (<strong>F1-Connecting</strong>).
+  </div>
+
+  <div class="cv-grid">
+    <!-- Columna principal -->
+    <div>
+      <section>
+        <h2 class="sec-title">Experiencia Profesional</h2>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Desarrollador de Paradox (VPN post-cuántica)</h3>
+            <span class="entry-date entry-date--active">07 ene 2027 — Actual</span>
+          </div>
+          <div class="entry-org">Sibuk · Valencia · Ciberseguridad</div>
+          <ul>
+            <li>Desarrollo de <strong>Paradox</strong>, una VPN post-cuántica orientada a proteger comunicaciones frente a amenazas cuánticas futuras.</li>
+            <li>Participación en el desarrollo de productos de ciberseguridad dentro de un equipo de ingeniería multidisciplinar.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Desarrollador Java — Proyecto PAI</h3>
+            <span class="entry-date">Oct 2026 — Dic 2026</span>
+          </div>
+          <div class="entry-org">Laberit · Valencia · Sector Público</div>
+          <ul>
+            <li>Desarrollo y mantenimiento en Java para <strong>PAI (Plataforma Autonómica de Interoperabilidad de la Generalitat Valenciana)</strong>, infraestructura clave para el intercambio seguro de datos entre administraciones.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Prácticas Curriculares — Operación de Sistemas y Transacciones</h3>
+            <span class="entry-date">Oct 2025 — Dic 2025</span>
+          </div>
+          <div class="entry-org">F1-Connecting · Valencia · Sector Fintech / Pagos</div>
+          <ul>
+            <li>Controles de apertura de servidores y monitorización de transacciones bancarias en Linux vía SSH.</li>
+            <li>Análisis de logs, diagnóstico y resolución de incidencias en tiempo real con protocolos estándar (TCP/IP, ISO 8583).</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Secretario — Asamblea de Representantes (AdR)</h3>
+            <span class="entry-date">Sep 2024 — Actual</span>
+          </div>
+          <div class="entry-org">ETSE — Universitat de València · Burjassot</div>
+          <ul>
+            <li>Gestión documental y administrativa oficial: actas, convocatorias, resoluciones y seguimiento de acuerdos.</li>
+            <li>Coordinación del documento de medidas urgentes ante la DANA (noviembre de 2024) dirigido a Dirección de la ETSE-UV y Rectorado, respaldado por la Asamblea General de Estudiantes.</li>
+            <li>Participación en congresos de juventud (Ministerio de Juventud e Infancia) y eventos de ISACA.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Miembro — Asamblea General de Estudiantes (AGE UV)</h3>
+            <span class="entry-date">Sep 2023 — Ene 2025</span>
+          </div>
+          <div class="entry-org">Universitat de València · Valencia</div>
+          <ul>
+            <li>Representación del estudiantado en el máximo órgano de representación estudiantil de la Universitat de València.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2 class="sec-title">Formación Académica e Investigación</h2>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Máster Universitario en Tecnologías Web, Cloud y Apps Móviles (TWCAM)</h3>
+            <span class="entry-date">2026 — 2027</span>
+          </div>
+          <div class="entry-org">ETSE — Universitat de València</div>
+          <ul>
+            <li>Especialización en backend (Django, Jakarta EE / WildFly, JMeter), redes SDN (Ryu / OpenFlow 1.3), multimedia (FFmpeg, AV1/HEVC/VP9), Angular, D3.js y seguridad en contenedores.</li>
+            <li><strong>Próximo TFM</strong> (tutor: Carlos Reaño González): gestor centralizado y seguro de colas de trabajos para un único servidor Linux con arquitectura híbrida (Angular, Django, PostgreSQL), órdenes firmadas con <strong>Ed25519</strong>, socket Unix (<code>SO_PEERCRED</code>) y ejecución efímera aislada.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Grado en Ingeniería Telemática</h3>
+            <span class="entry-date">Sep 2022 — May 2026</span>
+          </div>
+          <div class="entry-org">ETSE — Universitat de València · Delegado de titulación y miembro CAT</div>
+          <ul>
+            <li><strong>TFG — Nota: 9 / 10</strong> (tutor: Carlos Pérez Conde): <em>«Análisis de la seguridad de contenedores y distribuciones inmutables contra vulnerabilidades habituales»</em>. Evaluación experimental de 6 escenarios KVM/QEMU (Fedora Silverblue/Workstation y openSUSE Aeon/Tumbleweed) frente a 5 cadenas de ataque basadas en CVEs.</li>
+            <li>Prácticas en redes LAN/routing, administración Linux, Suricata y SELinux.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-role">Bachillerato Científico-Tecnológico</h3>
+            <span class="entry-date">2020 — 2022</span>
+          </div>
+          <div class="entry-org">IES Font de Sant Lluís · Valencia · Consejo escolar (2018–2022)</div>
+        </article>
+      </section>
+    </div>
+
+    <!-- Columna lateral -->
+    <aside>
+      <div class="aside-block">
+        <h2 class="sec-title">Competencias Técnicas</h2>
+        <p class="skill-cat">Sistemas, Redes y Seguridad</p>
+        <div class="tags">
+          <span class="tag">Linux</span>
+          <span class="tag">SELinux</span>
+          <span class="tag">cgroups / namespaces</span>
+          <span class="tag">TCP/IP</span>
+          <span class="tag">ISO 8583</span>
+          <span class="tag">SSH</span>
+          <span class="tag">Suricata</span>
+          <span class="tag">OpenFlow 1.3</span>
+          <span class="tag">KVM / QEMU</span>
+        </div>
+
+        <p class="skill-cat">Desarrollo y Cloud</p>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">Jakarta EE</span>
+          <span class="tag">Python</span>
+          <span class="tag">Django / DRF</span>
+          <span class="tag">C++</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Docker Compose</span>
+          <span class="tag">Cloudflare Workers</span>
+          <span class="tag">D1 SQL</span>
+        </div>
+
+        <p class="skill-cat">Frontend y Herramientas</p>
+        <div class="tags">
+          <span class="tag">Angular</span>
+          <span class="tag">JavaScript / TS</span>
+          <span class="tag">D3.js</span>
+          <span class="tag">HTML / CSS</span>
+          <span class="tag">PHP</span>
+          <span class="tag">Git</span>
+          <span class="tag">Apache JMeter</span>
+          <span class="tag">FFmpeg</span>
+        </div>
+      </div>
+
+      <div class="aside-block">
+        <h2 class="sec-title">Certificaciones</h2>
+        <ul class="kv-list">
+          <li><span>Red Hat System Admin I</span><span class="kv-code">RH124</span></li>
+          <li><span>Red Hat System Admin II</span><span class="kv-code">RH134</span></li>
+        </ul>
+      </div>
+
+      <div class="aside-block">
+        <h2 class="sec-title">Idiomas</h2>
+        <ul class="kv-list">
+          <li><span>Español</span><span class="kv-code">Nativo</span></li>
+          <li><span>Catalán / Valencià</span><span class="kv-code">Nativo / B2</span></li>
+          <li><span>Inglés</span><span class="kv-code">B2 · rumbo C1</span></li>
+        </ul>
+      </div>
+
+      <div class="aside-block">
+        <h2 class="sec-title">Proyectos e Iniciativas</h2>
+        <div class="mini-proj">
+          <strong>Bot de Recordatorios Serverless</strong>
+          <span>Migrado de Python (aiogram, APScheduler, SQLite) a Cloudflare Workers + D1 + Webhooks + Cron.</span>
+        </div>
+        <div class="mini-proj">
+          <strong>Propuestas AdR ante la DANA</strong>
+          <span>Coordinación de medidas académicas y de movilidad presentadas a Dirección ETSE-UV y Rectorado (nov 2024).</span>
+        </div>
+        <div class="mini-proj">
+          <strong>Medialab ETSE-UV · Gestor</strong>
+          <span>Co-gestión técnica del estudio de grabación de podcasts, reservas y mantenimiento de equipos (desde 2024).</span>
+        </div>
+        <div class="mini-proj">
+          <strong>ETSECutats · Podcast</strong>
+          <span>Colaboración y producción de entrevistas a dirección e investigadores de la comunidad universitaria.</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="cv-footer">
+    <span>Portfolio interactivo con simuladores del TFG y TFM: https://bxbx3rt.github.io</span>
+    <span>Actualizado · Edición 2027</span>
+  </footer>
+</body>
+</html>
