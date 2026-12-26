@@ -26,14 +26,14 @@
   };
 
   var FLOW_COLORS = {
-    "flow-1": "#1F4B7A",
-    "flow-2": "#B26A00",
-    "flow-3": "#1D6B48",
-    "flow-4": "#B3261E",
-    "flow-5": "#1D6B48",
-    "flow-6": "#1F4B7A",
-    "flow-7": "#B26A00",
-    "flow-8": "#B3261E"
+    "flow-1": "#1D4ED8",
+    "flow-2": "#B45309",
+    "flow-3": "#047857",
+    "flow-4": "#BE123C",
+    "flow-5": "#047857",
+    "flow-6": "#1D4ED8",
+    "flow-7": "#B45309",
+    "flow-8": "#BE123C"
   };
 
   function markCell(val) {
@@ -79,87 +79,87 @@
       svgHost.innerHTML =
         '<svg class="tfm-svg" viewBox="0 0 1080 450" role="img" aria-label="Arquitectura en tres zonas del gestor de colas del TFM">' +
         "<defs>" +
-        '<marker id="arrow-1F4B7A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1F4B7A"/></marker>' +
-        '<marker id="arrow-B26A00" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#B26A00"/></marker>' +
-        '<marker id="arrow-1D6B48" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1D6B48"/></marker>' +
-        '<marker id="arrow-B3261E" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#B3261E"/></marker>' +
+        '<marker id="arrow-1D4ED8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/></marker>' +
+        '<marker id="arrow-B45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/></marker>' +
+        '<marker id="arrow-047857" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/></marker>' +
+        '<marker id="arrow-BE123C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#BE123C"/></marker>' +
         "</defs>" +
         /* Zonas */
-        '<rect class="svg-zone" x="18" y="34" width="238" height="392" rx="8" fill="#F4F1EA" stroke="#94A3B8"/>' +
-        '<text x="137" y="58" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600" fill="#334155">1. CLIENTES (RED)</text>' +
-        '<rect class="svg-zone" x="336" y="34" width="332" height="392" rx="8" fill="#EFF6FF" stroke="#1F4B7A"/>' +
-        '<text x="502" y="58" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600" fill="#1F4B7A">2. DOCKER COMPOSE (sin docker.sock)</text>' +
-        '<rect class="svg-zone" x="748" y="34" width="314" height="392" rx="8" fill="#FFFBEB" stroke="#B26A00"/>' +
-        '<text x="905" y="58" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600" fill="#B26A00">3. HOST LINUX (fuera de Docker)</text>' +
+        '<rect class="svg-zone" x="18" y="34" width="238" height="392" rx="8" fill="#F8FAFC" stroke="#94A3B8"/>' +
+        '<text x="137" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#334155">1. CLIENTES (RED)</text>' +
+        '<rect class="svg-zone" x="336" y="34" width="332" height="392" rx="8" fill="#EFF6FF" stroke="#1D4ED8"/>' +
+        '<text x="502" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1D4ED8">2. DOCKER COMPOSE (sin docker.sock)</text>' +
+        '<rect class="svg-zone" x="748" y="34" width="314" height="392" rx="8" fill="#FFFBEB" stroke="#B45309"/>' +
+        '<text x="905" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#B45309">3. HOST LINUX (fuera de Docker)</text>' +
         /* Fronteras de confianza */
         '<line x1="296" y1="22" x2="296" y2="436" stroke="#94A3B8" stroke-dasharray="5 4" stroke-width="1.2"/>' +
-        '<rect x="249" y="8" width="94" height="22" rx="4" fill="#EAF0F6" stroke="#1F4B7A" stroke-width="1"/>' +
-        '<text x="296" y="23" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600" fill="#1F4B7A">TLS / HTTPS</text>' +
-        '<line x1="708" y1="22" x2="708" y2="436" stroke="#B3261E" stroke-dasharray="5 4" stroke-width="1.3"/>' +
-        '<rect x="646" y="8" width="124" height="22" rx="4" fill="#FBE9E7" stroke="#B3261E" stroke-width="1"/>' +
-        '<text x="708" y="23" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600" fill="#B3261E">FRONTERA DE HOST</text>' +
+        '<rect x="249" y="8" width="94" height="22" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1"/>' +
+        '<text x="296" y="23" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">TLS / HTTPS</text>' +
+        '<line x1="708" y1="22" x2="708" y2="436" stroke="#BE123C" stroke-dasharray="5 4" stroke-width="1.3"/>' +
+        '<rect x="646" y="8" width="124" height="22" rx="4" fill="#FFF1F2" stroke="#BE123C" stroke-width="1"/>' +
+        '<text x="708" y="23" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#BE123C">FRONTERA DE HOST</text>' +
         /* Flujos base + animados */
         flowElements +
         /* Etiquetas limpias sobre conectores */
-        '<rect x="248" y="108" width="96" height="30" rx="4" fill="#FFFFFF" stroke="#1F4B7A" stroke-width="0.9"/>' +
-        '<text x="296" y="121" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#1F4B7A">[1][6] HTTPS</text>' +
-        '<text x="296" y="133" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#525752">API REST</text>' +
-        '<rect x="642" y="86" width="132" height="34" rx="4" fill="#FFFFFF" stroke="#B26A00" stroke-width="0.9"/>' +
-        '<text x="708" y="100" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#B26A00">[2][7] Socket Unix</text>' +
-        '<text x="708" y="113" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#525752">Ed25519 (solo ID)</text>' +
-        '<rect x="642" y="190" width="132" height="34" rx="4" fill="#FFFFFF" stroke="#1D6B48" stroke-width="0.9"/>' +
-        '<text x="708" y="204" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#1D6B48">[3][6] Pull &amp; Retorno</text>' +
-        '<text x="708" y="217" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#525752">Comprueba H(T)</text>' +
-        '<rect x="424" y="236" width="152" height="30" rx="4" fill="#FFFFFF" stroke="#6D28D9" stroke-width="0.9"/>' +
-        '<text x="500" y="249" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#6D28D9">[1][4][6] ORM Atómico</text>' +
-        '<text x="500" y="261" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#525752">select_for_update</text>' +
+        '<rect x="248" y="108" width="96" height="30" rx="4" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="0.9"/>' +
+        '<text x="296" y="121" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#1D4ED8">[1][6] HTTPS</text>' +
+        '<text x="296" y="133" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#475569">API REST</text>' +
+        '<rect x="642" y="86" width="132" height="34" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="0.9"/>' +
+        '<text x="708" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#B45309">[2][7] Socket Unix</text>' +
+        '<text x="708" y="113" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#475569">Ed25519 (solo ID)</text>' +
+        '<rect x="642" y="190" width="132" height="34" rx="4" fill="#FFFFFF" stroke="#047857" stroke-width="0.9"/>' +
+        '<text x="708" y="204" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#047857">[3][6] Pull &amp; Retorno</text>' +
+        '<text x="708" y="217" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#475569">Comprueba H(T)</text>' +
+        '<rect x="424" y="236" width="152" height="30" rx="4" fill="#FFFFFF" stroke="#4338CA" stroke-width="0.9"/>' +
+        '<text x="500" y="249" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#4338CA">[1][4][6] ORM Atómico</text>' +
+        '<text x="500" y="261" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#475569">select_for_update</text>' +
         '<rect x="836" y="236" width="138" height="30" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="0.9"/>' +
-        '<text x="905" y="249" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#161816">[4][8] execve &amp; cgroup</text>' +
-        '<text x="905" y="261" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#525752">[5] stdout / rc</text>' +
+        '<text x="905" y="249" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#0B1220">[4][8] execve &amp; cgroup</text>' +
+        '<text x="905" y="261" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#475569">[5] stdout / rc</text>' +
         /* Nodos */
         '<g id="node-gui" class="svg-node">' +
-        '<rect x="38" y="92" width="197" height="112" rx="6" stroke="#1F4B7A"/>' +
-        '<text x="136" y="118" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="700" fill="#161816">GUI Web (Angular)</text>' +
-        '<text x="136" y="139" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">Contenedor SPA</text>' +
-        '<text x="136" y="158" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1F4B7A">guest · userbase · admin</text>' +
-        '<text x="136" y="182" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="#1D6B48">Sin acceso al host ni BD</text>' +
+        '<rect x="38" y="92" width="197" height="112" rx="6" stroke="#1D4ED8"/>' +
+        '<text x="136" y="118" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700" fill="#0B1220">GUI Web (Angular)</text>' +
+        '<text x="136" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Contenedor SPA</text>' +
+        '<text x="136" y="158" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#1D4ED8">guest · userbase · admin</text>' +
+        '<text x="136" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#047857">Sin acceso al host ni BD</text>' +
         "</g>" +
         '<g id="node-cli" class="svg-node">' +
-        '<rect x="38" y="278" width="197" height="112" rx="6" stroke="#1F4B7A"/>' +
-        '<text x="136" y="304" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="700" fill="#161816">CLI (Python)</text>' +
-        '<text x="136" y="325" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">Terminal del usuario</text>' +
-        '<text x="136" y="344" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">Consume la misma API</text>' +
-        '<text x="136" y="368" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="#1F4B7A">Integrable en scripts</text>' +
+        '<rect x="38" y="278" width="197" height="112" rx="6" stroke="#1D4ED8"/>' +
+        '<text x="136" y="304" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700" fill="#0B1220">CLI (Python)</text>' +
+        '<text x="136" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Terminal del usuario</text>' +
+        '<text x="136" y="344" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Consume la misma API</text>' +
+        '<text x="136" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#1D4ED8">Integrable en scripts</text>' +
         "</g>" +
         '<g id="node-backend" class="svg-node">' +
-        '<rect x="365" y="90" width="275" height="130" rx="6" stroke="#1F4B7A"/>' +
-        '<text x="502" y="116" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700" fill="#161816">Backend (Django + DRF)</text>' +
-        '<text x="502" y="137" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">API REST · RBAC · Aprobación</text>' +
-        '<text x="502" y="156" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">Asigna GID fijo y calcula H(T)</text>' +
-        '<text x="502" y="179" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#B26A00">Firma órdenes: Ed25519</text>' +
-        '<text x="502" y="198" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#1D6B48">Verifica retorno firmado</text>' +
+        '<rect x="365" y="90" width="275" height="130" rx="6" stroke="#1D4ED8"/>' +
+        '<text x="502" y="116" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="#0B1220">Backend (Django + DRF)</text>' +
+        '<text x="502" y="137" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">API REST · RBAC · Aprobación</text>' +
+        '<text x="502" y="156" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Asigna GID fijo y calcula H(T)</text>' +
+        '<text x="502" y="179" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="600" fill="#B45309">Firma órdenes: Ed25519</text>' +
+        '<text x="502" y="198" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="600" fill="#047857">Verifica retorno firmado</text>' +
         "</g>" +
         '<g id="node-db" class="svg-node">' +
-        '<rect x="365" y="280" width="275" height="114" rx="6" stroke="#6D28D9"/>' +
-        '<text x="502" y="307" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700" fill="#161816">PostgreSQL</text>' +
-        '<text x="502" y="328" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">Cola · T, H(T) · Histórico · Logs</text>' +
-        '<text x="502" y="348" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#525752">Transiciones atómicas</text>' +
-        '<text x="502" y="371" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="#6D28D9">Fuente de verdad · Solo Backend</text>' +
+        '<rect x="365" y="280" width="275" height="114" rx="6" stroke="#4338CA"/>' +
+        '<text x="502" y="307" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="#0B1220">PostgreSQL</text>' +
+        '<text x="502" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Cola · T, H(T) · Histórico · Logs</text>' +
+        '<text x="502" y="348" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#475569">Transiciones atómicas</text>' +
+        '<text x="502" y="371" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#4338CA">Fuente de verdad · Solo Backend</text>' +
         "</g>" +
         '<g id="node-executor" class="svg-node">' +
-        '<rect x="775" y="90" width="262" height="130" rx="6" stroke="#B26A00"/>' +
-        '<text x="906" y="116" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700" fill="#161816">Demonio Ejecutor</text>' +
-        '<text x="906" y="137" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#525752">Privilegios mínimos (no root)</text>' +
-        '<text x="906" y="156" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#525752">SO_PEERCRED + IDs estrictos</text>' +
-        '<text x="906" y="179" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#B26A00">Clave pública Backend</text>' +
-        '<text x="906" y="198" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#B3261E">Sin credenciales de PostgreSQL</text>' +
+        '<rect x="775" y="90" width="262" height="130" rx="6" stroke="#B45309"/>' +
+        '<text x="906" y="116" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="#0B1220">Demonio Ejecutor</text>' +
+        '<text x="906" y="137" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Privilegios mínimos (no root)</text>' +
+        '<text x="906" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#475569">SO_PEERCRED + IDs estrictos</text>' +
+        '<text x="906" y="179" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="600" fill="#B45309">Clave pública Backend</text>' +
+        '<text x="906" y="198" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="600" fill="#BE123C">Sin credenciales de PostgreSQL</text>' +
         "</g>" +
         '<g id="node-sandbox" class="svg-node">' +
-        '<rect x="775" y="280" width="262" height="114" rx="6" stroke="#B3261E"/>' +
-        '<text x="906" y="307" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700" fill="#161816">Entorno Efímero</text>' +
-        '<text x="906" y="328" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#525752">execve (sin intérprete shell)</text>' +
-        '<text x="906" y="348" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#525752">Usuario job-&lt;id&gt; + GID fijo</text>' +
-        '<text x="906" y="371" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="#B3261E">scope/cgroup + directorio propio</text>' +
+        '<rect x="775" y="280" width="262" height="114" rx="6" stroke="#BE123C"/>' +
+        '<text x="906" y="307" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="#0B1220">Entorno Efímero</text>' +
+        '<text x="906" y="328" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#475569">execve (sin intérprete shell)</text>' +
+        '<text x="906" y="348" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#475569">Usuario job-&lt;id&gt; + GID fijo</text>' +
+        '<text x="906" y="371" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#BE123C">scope/cgroup + directorio propio</text>' +
         "</g>" +
         "</svg>";
     }

@@ -32,6 +32,7 @@ window.Portfolio.DATA = {
     {
       period: "7 ene 2027 — Actualidad",
       kind: "Actual · Ciberseguridad",
+      badge: "SB",
       role: "Desarrollador de Paradox (VPN post-cuántica)",
       org: "Sibuk · Valencia",
       bullets: [
@@ -42,6 +43,7 @@ window.Portfolio.DATA = {
     {
       period: "Oct 2026 — Dic 2026",
       kind: "Experiencia · Sector Público",
+      badge: "LB",
       role: "Desarrollador Java — Proyecto PAI",
       org: "Laberit · Valencia",
       bullets: [
@@ -51,6 +53,7 @@ window.Portfolio.DATA = {
     {
       period: "2026 — 2027",
       kind: "Máster Universitario",
+      badge: "UV",
       role: "Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles (TWCAM)",
       org: "ETSE — Universitat de València · Burjassot",
       bullets: [
@@ -61,6 +64,7 @@ window.Portfolio.DATA = {
     {
       period: "Oct 2025 — Dic 2025",
       kind: "Experiencia Fintech",
+      badge: "F1",
       role: "Prácticas Curriculares — Monitorización de Transacciones y Operación de Sistemas",
       org: "F1-Connecting · Sector Fintech / Procesamiento de pagos (Valencia)",
       bullets: [
@@ -72,6 +76,7 @@ window.Portfolio.DATA = {
     {
       period: "Sep 2024 — Actualidad",
       kind: "Liderazgo y Gestión",
+      badge: "AR",
       role: "Secretario — Asamblea de Representantes (AdR)",
       org: "ETSE — Universitat de València",
       bullets: [
@@ -83,6 +88,7 @@ window.Portfolio.DATA = {
     {
       period: "2022 — 2026",
       kind: "Grado Universitario",
+      badge: "UV",
       role: "Grado en Ingeniería Telemática",
       org: "ETSE — Universitat de València",
       bullets: [
@@ -94,6 +100,7 @@ window.Portfolio.DATA = {
     {
       period: "2020 — 2022",
       kind: "Etapa previa",
+      badge: "ES",
       role: "Bachillerato Científico-Tecnológico",
       org: "IES Font de Sant Lluís · Valencia",
       bullets: [
@@ -572,6 +579,73 @@ window.Portfolio.DATA = {
       details:
         "Entrevistas al director y vicedirector de la ETSE-UV, investigadores y distintos perfiles de la comunidad universitaria.",
       tags: ["Comunicación", "Producción", "Comunidad Académica"]
+    }
+  ],
+
+  githubRepos: [
+    {
+      name: "PasswordManager",
+      lang: "C++",
+      year: "2025",
+      url: "https://github.com/bxbx3rt/PasswordManager",
+      summary: "Gestor de contraseñas en C++ con implementación propia de SHA-256 sin almacenar contraseñas en texto plano.",
+      files: ["main.cpp", "Gestor.cpp", "Cuenta.cpp", "sha256.cpp"]
+    },
+    {
+      name: "Client-Server-in-java",
+      lang: "Java",
+      year: "2025",
+      url: "https://github.com/bxbx3rt/Client-Server-in-java",
+      summary: "Arquitectura cliente-servidor modular en Java para comunicación en red e intercambio de peticiones y respuestas.",
+      files: ["cliente/", "servidor/"]
+    },
+    {
+      name: "Imput-comparator-in-java",
+      lang: "Java",
+      year: "2025",
+      url: "https://github.com/bxbx3rt/Imput-comparator-in-java",
+      summary: "Benchmark de rendimiento para medir tiempos de ejecución entre distintos flujos de entrada en Java.",
+      files: ["ComparaFlujos.java", "pruebas_cmd.txt"]
+    },
+    {
+      name: "Circuit-in-java",
+      lang: "Java",
+      year: "2025",
+      url: "https://github.com/bxbx3rt/Circuit-in-java",
+      summary: "Simulador orientado a objetos de circuitos lógicos digitales con puertas AND, OR, NOT y fuente de alimentación.",
+      files: ["Circuito.java", "And.java", "Or.java", "Not.java"]
+    },
+    {
+      name: "Website-Osint-Workspace",
+      lang: "JavaScript",
+      year: "2024",
+      url: "https://github.com/bxbx3rt/Website-Osint-Workspace",
+      summary: "Entorno web propio de práctica y organización de herramientas y recursos de OSINT (Open Source Intelligence).",
+      files: ["index.html", "estilo.css", "README.md"]
+    },
+    {
+      name: "Paswwd_mngr",
+      lang: "Python",
+      year: "2024",
+      url: "https://github.com/bxbx3rt/Paswwd_mngr",
+      summary: "Prototipo inicial de gestor de contraseñas en Python, base evolutiva previa a la reescritura en C++.",
+      files: ["gestor.py", "README.md"]
+    },
+    {
+      name: "Qr-Logger",
+      lang: "Python",
+      year: "2024",
+      url: "https://github.com/bxbx3rt/Qr-Logger",
+      summary: "Utilidad ligera en Python para la generación automatizada de códigos QR a partir de URLs.",
+      files: ["qr1.py", "README.md"]
+    },
+    {
+      name: "JAVA_BASICS",
+      lang: "Java",
+      year: "2025",
+      url: "https://github.com/bxbx3rt/JAVA_BASICS",
+      summary: "Colección didáctica universitaria: concurrencia con monitores, HeapSorter, contenedores y manejo de excepciones.",
+      files: ["EjemploMonitor.java", "HeapSorter.java", "Contenedor.java"]
     }
   ]
 };

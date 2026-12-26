@@ -38,10 +38,18 @@
             })
             .join("");
           var isCurrent = item.kind && item.kind.indexOf("Actual") !== -1;
+          var badge = item.badge || "··";
           return (
             '<article class="timeline-item' +
             (isCurrent ? " timeline-item--current" : "") +
             ' reveal-item">' +
+            '<div class="timeline-item__head">' +
+            '<span class="timeline-monogram' +
+            (isCurrent ? " timeline-monogram--current" : "") +
+            '" aria-hidden="true">' +
+            badge +
+            "</span>" +
+            '<div class="timeline-item__heading">' +
             '<div class="timeline-item__top">' +
             '<span class="timeline-item__period">' +
             item.period +
@@ -58,6 +66,8 @@
             '<p class="timeline-item__org">' +
             item.org +
             "</p>" +
+            "</div>" +
+            "</div>" +
             '<ul class="timeline-item__bullets">' +
             bullets +
             "</ul>" +
@@ -378,10 +388,98 @@
     });
   }
 
+  function initGithubRepos() {
+    var grid = document.getElementById("github-repos-grid");
+    var filterBar = document.getElementById("github-filters");
+    if (!grid || !filterBar) return;
+
+    var repos = window.Portfolio.DATA.githubRepos || [];
+    var langColors = {
+      "C++": "#F34B7D",
+      Java: "#B07219",
+      Python: "#3572A5",
+      JavaScript: "#CA8A04"
+    };
+    var activeLang = "all";
+
+    function render() {
+      var list =
+        activeLang === "all"
+          ? repos
+          : repos.filter(function (r) {
+              return r.lang === activeLang;
+            });
+
+      grid.innerHTML = list
+        .map(function (r) {
+          var color = langColors[r.lang] || "#64748B";
+          var filesHtml = (r.files || [])
+            .map(function (f) {
+              return '<span class="repo-file">' + f + "</span>";
+            })
+            .join("");
+
+          return (
+            '<article class="repo-card">' +
+            '<div class="repo-card__top">' +
+            '<span class="repo-lang"><span class="repo-lang__dot" style="background:' +
+            color +
+            '"></span>' +
+            r.lang +
+            "</span>" +
+            '<span class="repo-year">' +
+            r.year +
+            "</span>" +
+            "</div>" +
+            '<h4 class="repo-card__name">' +
+            '<a href="' +
+            r.url +
+            '" target="_blank" rel="noopener noreferrer">' +
+            r.name +
+            "</a>" +
+            "</h4>" +
+            '<p class="repo-card__desc">' +
+            r.summary +
+            "</p>" +
+            '<div class="repo-files">' +
+            filesHtml +
+            "</div>" +
+            '<div class="repo-card__foot">' +
+            '<a class="repo-link" href="' +
+            r.url +
+            '" target="_blank" rel="noopener noreferrer">Ver código en GitHub &#8599;</a>' +
+            "</div>" +
+            "</article>"
+          );
+        })
+        .join("");
+    }
+
+    function setFilter(lang) {
+      activeLang = lang;
+      filterBar.querySelectorAll("[data-gh-filter]").forEach(function (btn) {
+        var match = btn.getAttribute("data-gh-filter") === lang;
+        btn.classList.toggle("is-active", match);
+        btn.setAttribute("aria-pressed", match ? "true" : "false");
+      });
+      render();
+    }
+
+    filterBar.querySelectorAll("[data-gh-filter]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setFilter(btn.getAttribute("data-gh-filter"));
+      });
+    });
+
+    window.Portfolio.setGithubFilter = setFilter;
+    render();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     renderHeroDossier();
     renderCvSection();
     initTwcamExplorer();
+    initGithubRepos();
     renderProjectsSection();
     window.Portfolio.initTfgSimulator();
     window.Portfolio.initTfmProtocol();

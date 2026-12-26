@@ -3,27 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roberto Soria Casanova — Ciberseguridad, Sistemas Linux y Desarrollo Web</title>
+  <title>Roberto Soria Casanova — Ciberseguridad, Sistemas Linux y Desarrollo</title>
   <meta
     name="description"
-    content="Portfolio profesional interactivo de Roberto Soria Casanova: Paradox VPN post-cuántica (Sibuk), proyecto PAI (Laberit), TFG en Linux inmutable (9/10), Máster TWCAM, próximo TFM y CV descargable."
+    content="Portfolio interactivo de Roberto Soria Casanova: Paradox VPN post-cuántica (Sibuk), proyecto PAI (Laberit), TFG en Linux inmutable (9/10), Máster TWCAM, próximo TFM, repositorios GitHub y CV descargable."
   />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Barra superior de progreso de lectura -->
+  <!-- Barra superior de progreso -->
   <div class="reading-progress" aria-hidden="true">
     <div id="reading-progress-bar" class="reading-progress__bar"></div>
   </div>
 
-  <!-- Cabecera fija con navegación numerada -->
+  <!-- Cabecera fija -->
   <header class="site-header">
     <div class="site-header__inner">
       <a href="#portada" class="brand" aria-label="Inicio — Roberto Soria Casanova">
@@ -36,7 +36,7 @@
         <a href="#tfg" class="main-nav__link" data-nav-target="tfg"><span class="num">02</span> TFG</a>
         <a href="#master" class="main-nav__link" data-nav-target="master"><span class="num">03</span> Máster</a>
         <a href="#tfm" class="main-nav__link" data-nav-target="tfm"><span class="num">04</span> TFM</a>
-        <a href="#proyectos" class="main-nav__link" data-nav-target="proyectos"><span class="num">05</span> Proyectos</a>
+        <a href="#proyectos" class="main-nav__link" data-nav-target="proyectos"><span class="num">05</span> GitHub &amp; Proyectos</a>
         <a href="#contacto" class="main-nav__link" data-nav-target="contacto"><span class="num">06</span> Contacto</a>
       </nav>
 
@@ -44,7 +44,7 @@
         <a
           href="assets/CV_Roberto_Soria_Casanova.pdf"
           download="CV_Roberto_Soria_Casanova.pdf"
-          class="btn btn--sm header-cv-btn"
+          class="btn btn--on-dark btn--sm header-cv-btn"
           title="Descargar currículum en PDF"
         >
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -85,15 +85,15 @@
     <a href="#tfg" class="mobile-drawer__link"><span>02</span> TFG · Linux Inmutable</a>
     <a href="#master" class="mobile-drawer__link"><span>03</span> Máster TWCAM</a>
     <a href="#tfm" class="mobile-drawer__link"><span>04</span> Próximo TFM</a>
-    <a href="#proyectos" class="mobile-drawer__link"><span>05</span> Proyectos y Comunidad</a>
+    <a href="#proyectos" class="mobile-drawer__link"><span>05</span> GitHub y Proyectos</a>
     <a href="#contacto" class="mobile-drawer__link"><span>06</span> Contacto</a>
     <a
       href="assets/CV_Roberto_Soria_Casanova.pdf"
       download="CV_Roberto_Soria_Casanova.pdf"
-      class="btn"
+      class="btn btn--on-dark"
       style="margin-top:8px;"
     >
-      Descargar CV en PDF
+      Descargar CV (PDF)
     </a>
     <button type="button" class="btn btn--primary" style="margin-top:4px;" data-start-tour>
       Iniciar visita guiada (2 min)
@@ -123,7 +123,7 @@
       <span class="chapter-rail__dot"></span>
     </a>
     <a href="#proyectos" class="chapter-rail__item" data-nav-target="proyectos">
-      <span class="chapter-rail__label">05 Proyectos</span>
+      <span class="chapter-rail__label">05 GitHub</span>
       <span class="chapter-rail__dot"></span>
     </a>
     <a href="#contacto" class="chapter-rail__item" data-nav-target="contacto">
@@ -133,23 +133,23 @@
   </aside>
 
   <main>
-    <!-- 00. PORTADA -->
+    <!-- 00. HERO DEEP SLATE NAVY -->
     <section id="portada" class="hero" data-chapter>
       <div class="container">
         <div class="hero-grid">
           <div class="reveal-item is-visible">
             <div class="hero-eyebrow">
               <span class="hero-eyebrow__dot" aria-hidden="true"></span>
-              <span>Sibuk · Paradox (VPN post-cuántica) &amp; Máster TWCAM · ETSE-UV</span>
+              <span>Sibuk · Paradox (VPN post-cuántica) &amp; Máster TWCAM</span>
             </div>
             <h1 class="hero-title">
-              Ciberseguridad, sistemas Linux y plataformas web <em>verificables</em>.
+              Ciberseguridad, sistemas Linux y software <em>verificable</em>.
             </h1>
             <p class="hero-subtitle">
               Soy <strong>Roberto Soria Casanova</strong>. Desarrollo <strong>Paradox</strong>, una VPN
-              post-cuántica en <strong>Sibuk</strong> (desde el 7 de enero). Anteriormente trabajé como
-              desarrollador Java en <strong>Laberit</strong> para <strong>PAI</strong> (Generalitat Valenciana),
-              evalué la seguridad de Linux inmutable en mi TFG (9/10) y diseño mi TFM con órdenes firmadas en Ed25519.
+              post-cuántica en <strong>Sibuk</strong> (desde el 7 de enero). Antes trabajé como desarrollador
+              Java en <strong>Laberit</strong> para <strong>PAI</strong> (Generalitat Valenciana), investigué
+              la seguridad de Linux inmutable en mi TFG (9/10) y diseño mi TFM con órdenes firmadas en Ed25519.
             </p>
             <div class="hero-cta-group">
               <button type="button" class="btn btn--primary" data-start-tour>
@@ -162,7 +162,7 @@
               <a
                 href="assets/CV_Roberto_Soria_Casanova.pdf"
                 download="CV_Roberto_Soria_Casanova.pdf"
-                class="btn btn--dark"
+                class="btn btn--on-dark"
               >
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -171,7 +171,7 @@
                 </svg>
                 Descargar CV (PDF)
               </a>
-              <a href="https://github.com/bxbx3rt" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+              <a href="https://github.com/bxbx3rt" target="_blank" rel="noopener noreferrer" class="btn btn--on-dark">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
                 </svg>
@@ -179,35 +179,43 @@
               </a>
             </div>
             <p class="hero-hint">
-              Explora libremente por capítulos o pulsa «Visita guiada» para un recorrido interactivo con los simuladores en vivo.
+              Recorrido interactivo sin bloqueo · Incluye simulador del TFG, diagrama del TFM y 8 repositorios de GitHub.
             </p>
           </div>
 
-          <aside id="portada-ficha" class="dossier-card reveal-item is-visible" aria-label="Dossier ejecutivo">
-            <div class="dossier-card__head">
-              <span>Dossier Ejecutivo</span>
-              <span class="dossier-card__tag">VALENCIA · ES</span>
+          <aside id="portada-ficha" class="dossier-card reveal-item is-visible" aria-label="Ficha de sistema">
+            <div class="dossier-card__chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="chrome-title">roberto@sibuk ~ $ profile --current</span>
             </div>
-            <dl id="hero-dossier-list" class="dossier-dl"></dl>
-            <div class="dossier-card__foot">
-              <span class="dossier-card__meta">Actualizado · 2027</span>
-              <a
-                href="assets/CV_Roberto_Soria_Casanova.pdf"
-                download="CV_Roberto_Soria_Casanova.pdf"
-                class="btn btn--on-dark btn--sm"
-              >
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-                CV actualizado
-              </a>
+            <div class="dossier-card__body">
+              <dl id="hero-dossier-list" class="dossier-dl"></dl>
+              <div class="dossier-card__foot">
+                <span class="dossier-card__meta">Valencia · ES · 2027</span>
+                <a
+                  href="assets/CV_Roberto_Soria_Casanova.pdf"
+                  download="CV_Roberto_Soria_Casanova.pdf"
+                  class="btn btn--primary btn--sm"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  CV PDF
+                </a>
+              </div>
             </div>
           </aside>
         </div>
+      </div>
+    </section>
 
-        <!-- Mapa de ruta en 4 estaciones claras -->
+    <!-- Barra puente flotante de 4 estaciones -->
+    <div class="bridge-wrap">
+      <div class="container">
         <nav class="route-strip reveal-item is-visible" aria-label="Resumen de recorrido">
           <a href="#trayectoria" class="route-card">
             <span class="route-card__num">01 / CURRÍCULUM</span>
@@ -217,40 +225,35 @@
           <a href="#tfg" class="route-card">
             <span class="route-card__num">02 / TFG · NOTA 9</span>
             <span class="route-card__title">Simulador Linux Inmutable</span>
-            <p class="route-card__desc">Pon a prueba 5 cadenas CVE reales sobre 6 escenarios Fedora y openSUSE.</p>
-          </a>
-          <a href="#master" class="route-card">
-            <span class="route-card__num">03 / MÁSTER TWCAM</span>
-            <span class="route-card__title">Trabajos y Laboratorios</span>
-            <p class="route-card__desc">Jakarta EE + JMeter, benchmark IEEE de códecs, SDN OpenFlow, Angular y D3.js.</p>
+            <p class="route-card__desc">5 cadenas CVE reales sobre 6 escenarios Fedora y openSUSE.</p>
           </a>
           <a href="#tfm" class="route-card">
-            <span class="route-card__num">04 / PRÓXIMO TFM</span>
+            <span class="route-card__num">03 / PRÓXIMO TFM</span>
             <span class="route-card__title">Protocolo en 8 Pasos</span>
-            <p class="route-card__desc">Arquitectura híbrida Django + PostgreSQL + ejecutor efímero con firmas Ed25519.</p>
+            <p class="route-card__desc">Arquitectura híbrida Django + PostgreSQL + ejecutor efímero con Ed25519.</p>
+          </a>
+          <a href="#proyectos" class="route-card">
+            <span class="route-card__num">04 / CÓDIGO ABIERTO</span>
+            <span class="route-card__title">Repositorios GitHub</span>
+            <p class="route-card__desc">8 proyectos reales en C++, Java, Python y JS junto a Cloudflare Workers.</p>
           </a>
         </nav>
       </div>
-    </section>
+    </div>
 
     <!-- 01. TRAYECTORIA / CV -->
     <section id="trayectoria" class="chapter" data-chapter>
       <div class="container">
         <div class="chapter-header">
-          <div class="chapter-meta">
-            <span class="chapter-num">Capítulo 01</span>
-            <span class="chapter-kicker">Currículum Vitae</span>
-            <div class="chapter-rule reveal-rule"></div>
-          </div>
-          <div>
-            <h2 class="chapter-title">Experiencia técnica en <em>ciberseguridad</em>, sector público y fintech</h2>
-            <p class="chapter-lead">
-              Actualmente en <strong>Sibuk</strong> desarrollando Paradox (VPN post-cuántica, desde el 7 de enero).
-              Anteriormente desarrollador Java en <strong>Laberit</strong> para la Plataforma Autonómica de
-              Interoperabilidad (PAI) de la Generalitat Valenciana, operación bancaria Linux en F1-Connecting y
-              representación estudiantil en la ETSE-UV.
-            </p>
-          </div>
+          <span class="chapter-badge">01 · Currículum Vitae</span>
+          <h2 class="chapter-title">Experiencia en <em>ciberseguridad</em>, sector público y fintech</h2>
+          <p class="chapter-lead">
+            Actualmente en <strong>Sibuk</strong> desarrollando Paradox (VPN post-cuántica, desde el 7 de enero).
+            Anteriormente desarrollador Java en <strong>Laberit</strong> para la Plataforma Autonómica de
+            Interoperabilidad (PAI) de la Generalitat Valenciana, operación bancaria Linux en F1-Connecting y
+            liderazgo estudiantil en la ETSE-UV.
+          </p>
+          <div class="chapter-rule reveal-rule"></div>
         </div>
 
         <div class="cv-layout">
@@ -259,8 +262,8 @@
           <aside class="cv-aside">
             <div class="panel-box panel-box--cv reveal-item">
               <h3 class="panel-box__title">Currículum Vitae en PDF</h3>
-              <p style="margin: 0 0 14px; font-size: 0.9rem; color: var(--obsidian-muted); line-height: 1.5;">
-                Versión actualizada en formato A4 lista para compartir o adjuntar, incluyendo Sibuk (Paradox),
+              <p style="margin: 0 0 15px; font-size: 0.9rem; color: #CBD5E1; line-height: 1.52;">
+                Versión actualizada en 1 página A4 lista para compartir o adjuntar: Sibuk (Paradox),
                 Laberit (PAI · GVA), TFG (9/10) y certificaciones Red Hat.
               </p>
               <a
@@ -296,25 +299,20 @@
     <section id="tfg" class="chapter chapter--tinted" data-chapter>
       <div class="container">
         <div class="chapter-header">
-          <div class="chapter-meta">
-            <span class="chapter-num">Capítulo 02</span>
-            <span class="chapter-kicker">TFG · Nota: 9 / 10</span>
-            <div class="chapter-rule reveal-rule"></div>
-          </div>
-          <div>
-            <h2 class="chapter-title">¿Frena la <em>inmutabilidad</em> en Linux un ataque real?</h2>
-            <p class="chapter-lead">
-              Trabajo de Fin de Grado dirigido por Carlos Pérez Conde. Evalué <strong>5 cadenas de ataque</strong>
-              basadas en CVEs sobre <strong>6 escenarios virtualizados (KVM/QEMU)</strong> con MAC en modo
-              <em>enforcing</em>, comparando sistemas inmutables y mutables en Fedora y openSUSE.
-            </p>
-          </div>
+          <span class="chapter-badge">02 · TFG · Nota 9 / 10</span>
+          <h2 class="chapter-title">¿Frena la <em>inmutabilidad</em> en Linux un ataque real?</h2>
+          <p class="chapter-lead">
+            Trabajo de Fin de Grado dirigido por Carlos Pérez Conde. Evalué <strong>5 cadenas de ataque</strong>
+            basadas en CVEs sobre <strong>6 escenarios virtualizados (KVM/QEMU)</strong> con MAC en modo
+            <em>enforcing</em>, comparando sistemas inmutables y mutables en Fedora y openSUSE.
+          </p>
+          <div class="chapter-rule reveal-rule"></div>
         </div>
 
         <div id="tfg-simulator" class="tfg-shell">
           <div class="mode-toolbar" data-tfg-toolbar>
             <span class="mode-toolbar__info">
-              Elige una cadena de ataque para ver qué ocurre fase por fase en los 6 sistemas:
+              Elige una cadena de ataque para simular fase por fase su efecto en los 6 sistemas:
             </span>
             <div class="segmented" role="group" aria-label="Nivel de lectura del TFG">
               <button type="button" class="segmented__btn is-active" data-mode="clear" aria-pressed="true">
@@ -355,18 +353,13 @@
     <section id="master" class="chapter" data-chapter>
       <div class="container">
         <div class="chapter-header">
-          <div class="chapter-meta">
-            <span class="chapter-num">Capítulo 03</span>
-            <span class="chapter-kicker">Máster TWCAM · 2026–2027</span>
-            <div class="chapter-rule reveal-rule"></div>
-          </div>
-          <div>
-            <h2 class="chapter-title">Qué hago en el <em>Máster</em>: backend, códecs, redes y web</h2>
-            <p class="chapter-lead">
-              Proyectos y memorias experimentales desarrollados en el Máster Universitario en Tecnologías Web,
-              Computación en la Nube y Aplicaciones Móviles de la ETSE-UV. Filtra por área o despliega los entregables.
-            </p>
-          </div>
+          <span class="chapter-badge">03 · Máster TWCAM · 2026–2027</span>
+          <h2 class="chapter-title">Qué hago en el <em>Máster</em>: backend, códecs, redes y web</h2>
+          <p class="chapter-lead">
+            Proyectos y memorias experimentales desarrollados en el Máster Universitario en Tecnologías Web,
+            Computación en la Nube y Aplicaciones Móviles de la ETSE-UV. Filtra por área o despliega los entregables.
+          </p>
+          <div class="chapter-rule reveal-rule"></div>
         </div>
 
         <div id="twcam-filters" class="filter-bar" role="group" aria-label="Filtrar asignaturas del Máster">
@@ -386,19 +379,14 @@
     <section id="tfm" class="chapter chapter--tinted" data-chapter>
       <div class="container">
         <div class="chapter-header">
-          <div class="chapter-meta">
-            <span class="chapter-num">Capítulo 04</span>
-            <span class="chapter-kicker">Próximo TFM · En desarrollo</span>
-            <div class="chapter-rule reveal-rule"></div>
-          </div>
-          <div>
-            <h2 class="chapter-title">Gestor de colas seguro con <em>órdenes firmadas</em> en Ed25519</h2>
-            <p class="chapter-lead">
-              Trabajo de Fin de Máster dirigido por Carlos Reaño González. Diseña una arquitectura híbrida en tres
-              zonas donde la web nunca toca el socket de Docker, el ejecutor no confía ciegamente en el backend y
-              cada tarea corre en un entorno efímero que desaparece al terminar.
-            </p>
-          </div>
+          <span class="chapter-badge">04 · Próximo TFM · En desarrollo</span>
+          <h2 class="chapter-title">Gestor de colas seguro con <em>órdenes firmadas</em> en Ed25519</h2>
+          <p class="chapter-lead">
+            Trabajo de Fin de Máster dirigido por Carlos Reaño González. Arquitectura híbrida en tres zonas donde
+            la web nunca toca el socket de Docker, el ejecutor no confía ciegamente en el backend y cada tarea corre
+            en un entorno efímero que desaparece al terminar.
+          </p>
+          <div class="chapter-rule reveal-rule"></div>
         </div>
 
         <div id="tfm-protocol" class="tfm-shell">
@@ -455,21 +443,45 @@
       </div>
     </section>
 
-    <!-- 05. PROYECTOS PROPIOS Y COMUNIDAD -->
+    <!-- 05. REPOSITORIOS GITHUB & PROYECTOS -->
     <section id="proyectos" class="chapter" data-chapter>
       <div class="container">
         <div class="chapter-header">
-          <div class="chapter-meta">
-            <span class="chapter-num">Capítulo 05</span>
-            <span class="chapter-kicker">Iniciativas &amp; Comunidad</span>
-            <div class="chapter-rule reveal-rule"></div>
-          </div>
+          <span class="chapter-badge">05 · Código Abierto &amp; Proyectos</span>
+          <h2 class="chapter-title">Repositorios en <em>GitHub</em> e iniciativas propias</h2>
+          <p class="chapter-lead">
+            Proyectos públicos publicados en <a href="https://github.com/bxbx3rt" target="_blank" rel="noopener noreferrer">@bxbx3rt</a>,
+            junto a migraciones serverless en producción real y trabajo en la comunidad de la ETSE-UV.
+          </p>
+          <div class="chapter-rule reveal-rule"></div>
+        </div>
+
+        <!-- 5.1 GitHub Repos -->
+        <div class="subsection-header">
           <div>
-            <h2 class="chapter-title">Proyectos propios y <em>compromiso</em> en la <span style="white-space: nowrap;">ETSE-UV</span></h2>
-            <p class="chapter-lead">
-              Más allá de la docencia reglada: migraciones serverless en producción real, coordinación estudiantil
-              en momentos críticos y divulgación universitaria.
-            </p>
+            <h3 class="subsection-title">5.1 · Código abierto en GitHub (@bxbx3rt)</h3>
+            <p class="subsection-sub">Filtra por lenguaje para explorar implementaciones en C++, Java, Python y JavaScript.</p>
+          </div>
+          <a href="https://github.com/bxbx3rt?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">
+            Ver todos en GitHub &#8599;
+          </a>
+        </div>
+
+        <div id="github-filters" class="filter-bar" role="group" aria-label="Filtrar repositorios por lenguaje">
+          <button type="button" class="filter-pill is-active" data-gh-filter="all" aria-pressed="true">Todos (8)</button>
+          <button type="button" class="filter-pill" data-gh-filter="C++" aria-pressed="false">C++ (1)</button>
+          <button type="button" class="filter-pill" data-gh-filter="Java" aria-pressed="false">Java (4)</button>
+          <button type="button" class="filter-pill" data-gh-filter="Python" aria-pressed="false">Python (2)</button>
+          <button type="button" class="filter-pill" data-gh-filter="JavaScript" aria-pressed="false">JavaScript (1)</button>
+        </div>
+
+        <div id="github-repos-grid" class="repos-grid"></div>
+
+        <!-- 5.2 Serverless & Comunidad -->
+        <div class="subsection-header">
+          <div>
+            <h3 class="subsection-title">5.2 · Arquitectura serverless y comunidad <span style="white-space: nowrap;">ETSE-UV</span></h3>
+            <p class="subsection-sub">Iniciativas reales fuera del aula: automatización en la nube, representación y divulgación.</p>
           </div>
         </div>
 
@@ -478,21 +490,15 @@
     </section>
 
     <!-- 06. CONTACTO -->
-    <section id="contacto" class="chapter chapter--tinted" data-chapter>
+    <section id="contacto" class="chapter chapter--dark" data-chapter>
       <div class="container">
         <div class="chapter-header">
-          <div class="chapter-meta">
-            <span class="chapter-num">Capítulo 06</span>
-            <span class="chapter-kicker">Contacto</span>
-            <div class="chapter-rule reveal-rule"></div>
-          </div>
-          <div>
-            <h2 class="chapter-title">Hablemos de sistemas, <em>ciberseguridad</em> o desarrollo</h2>
-            <p class="chapter-lead">
-              Disponible para conectar sobre criptografía post-cuántica, ingeniería de sistemas Linux,
-              arquitecturas backend/cloud o colaboraciones técnicas.
-            </p>
-          </div>
+          <span class="chapter-badge">06 · Contacto</span>
+          <h2 class="chapter-title">Hablemos de <em>ciberseguridad</em>, sistemas o desarrollo</h2>
+          <p class="chapter-lead">
+            Disponible para conectar sobre criptografía post-cuántica, ingeniería de sistemas Linux,
+            arquitecturas backend/cloud o colaboraciones técnicas.
+          </p>
         </div>
 
         <div class="contact-grid">
@@ -538,7 +544,7 @@
             </div>
           </div>
 
-          <aside class="panel-box reveal-item">
+          <aside class="panel-box reveal-item" style="color: var(--ink);">
             <h3 class="panel-box__title">Resumen ejecutivo</h3>
             <ul class="badge-list">
               <li><span>Sibuk · Paradox (VPN)</span><span class="badge-code">Actual</span></li>
@@ -559,7 +565,7 @@
     </div>
   </footer>
 
-  <!-- Visita guiada: marco no bloqueante + tarjeta narradora Obsidian -->
+  <!-- Visita guiada -->
   <div id="tour-spotlight" class="tour-spotlight" aria-hidden="true"></div>
 
   <aside id="tour-hud" class="tour-hud" aria-label="Visita guiada interactiva" aria-hidden="true">

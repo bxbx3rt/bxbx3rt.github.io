@@ -56,13 +56,16 @@
       }
     },
     {
-      target: "#projects-grid",
+      target: "#github-repos-grid",
       scrollTarget: "#proyectos",
-      title: "Proyectos propios e impacto universitario",
-      text: "Desde un bot de Telegram migrado a Cloudflare Workers + D1 sin servidor encendido, hasta la coordinación de medidas ante la DANA en la ETSE-UV y la gestión del estudio Medialab y ETSECutats.",
+      title: "Repositorios en GitHub y proyectos propios",
+      text: "He integrado tus 8 repositorios públicos de @bxbx3rt (PasswordManager en C++ con SHA-256, Client-Server-in-java, Website-Osint-Workspace, Qr-Logger...) junto al bot migrado a Cloudflare Workers + D1, la AdR ante la DANA, Medialab y ETSECutats.",
       onEnter: function () {
         if (window.Portfolio.tfm) {
           window.Portfolio.tfm.pause();
+        }
+        if (window.Portfolio.setGithubFilter) {
+          window.Portfolio.setGithubFilter("all");
         }
       }
     },
